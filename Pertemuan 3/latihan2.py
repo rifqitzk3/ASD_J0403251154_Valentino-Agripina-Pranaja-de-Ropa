@@ -3,7 +3,7 @@
 # Latihan 2: Pencarian pada node tertentu
 # ==========================================================
 
-# Node
+# Nodeaa
 class Node:
     def __init__(self, data):
         self.data = data

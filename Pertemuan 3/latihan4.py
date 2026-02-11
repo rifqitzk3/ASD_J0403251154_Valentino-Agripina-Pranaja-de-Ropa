@@ -34,7 +34,7 @@ class LinkedList:
         print("null")
 
     # ===================
-    # FUNGSI MERGE
+    # FUNGSI MERGEE
     # ===================
     
     def merge(self, other):

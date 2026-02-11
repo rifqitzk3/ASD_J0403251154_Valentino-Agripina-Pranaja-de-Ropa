@@ -3,7 +3,7 @@
 # Latihan 1: Menghapus node berdasarkan nilai tertentu 
 # ==========================================================
 
-# Node
+# Nodeaa
 class Node:
     def __init__(self, data):
         self.data = data
@@ -36,7 +36,7 @@ class LinkedList:
         print("None")
 
     # ===================
-    # FUNGSI DELETE
+    # FUNGSI DELETEE
     # ===================
 
     def delete_node(self, key):
